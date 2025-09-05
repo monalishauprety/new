@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monalisha Uprety — Personal Site</title>
+  <meta name="description" content="Personal webpage for Monalisha Uprety" />
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: #0f162f;
+      --text: #e7ecff;
+      --muted: #aeb7d4;
+      --accent: #8ab4ff;
+      --chip: #1b2447;
+      --ring: rgba(138,180,255,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background: radial-gradient(1200px 800px at 20% -10%, #142044, transparent 60%),
+                  radial-gradient(900px 600px at 100% 0%, #1b1847, transparent 60%),
+                  var(--bg);
+    }
+    .wrap{max-width:1000px; margin:0 auto; padding:32px 20px 60px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.0));
+      border:1px solid rgba(255,255,255,0.06);
+      border-radius:24px; padding:28px; box-shadow:0 20px 60px rgba(0,0,0,.35);
+      backdrop-filter: blur(6px);
+    }
+    header{display:flex; gap:20px; align-items:center;}
+    .avatar{
+      width:88px; height:88px; border-radius:20px; background:linear-gradient(135deg,#334,#556);
+      display:grid; place-items:center; font-weight:700; font-size:28px; color:#fff; border:1px solid rgba(255,255,255,.08);
+      box-shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+    h1{margin:0; font-size:clamp(28px, 4vw, 40px)}
+    .sub{color:var(--muted); margin-top:6px}
+    .btns{margin-top:14px; display:flex; flex-wrap:wrap; gap:10px}
+    .btn{
+      appearance:none; border:1px solid rgba(255,255,255,.12); color:var(--text);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      padding:10px 14px; border-radius:14px; font-weight:600; text-decoration:none; display:inline-flex; gap:8px; align-items:center;
+      box-shadow:0 8px 20px rgba(0,0,0,.25);
+    }
+    .btn.primary{ border-color: transparent; background: linear-gradient(180deg, #5b8dff, #3f6eff); color:white;}
+    .grid{display:grid; gap:18px}
+    @media(min-width:800px){
+      .grid{grid-template-columns:1.2fr 1fr}
+    }
+    section{background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:20px; padding:20px}
+    section h2{margin:0 0 10px; font-size:20px}
+    p{line-height:1.7; color:var(--text)}
+    .muted{color:var(--muted)}
+    .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px}
+    .chip{background:var(--chip); border:1px solid rgba(255,255,255,.06); padding:8px 12px; border-radius:999px; font-weight:600}
+    .list{display:grid; gap:12px; margin-top:8px}
+    .item{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.0)); padding:14px; border-radius:14px; border:1px solid rgba(255,255,255,.06)}
+    footer{margin-top:24px; color:var(--muted); font-size:14px; text-align:center}
+    a{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="avatar" aria-hidden="true">MU</div>
+        <div>
+          <h1>Monalisha Uprety</h1>
+          <div class="sub">BCA Student • Learner • Builder</div>
+          <div class="btns">
+            <a class="btn primary" href="mailto:you@example.com">Contact Me</a>
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn" href="#about">About</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid" style="margin-top:22px">
+        <section id="about">
+          <h2>About Me</h2>
+          <p>
+            Hello! I’m <strong>Monalisha</strong>, a BCA student who loves turning ideas into clean, user-friendly
+            experiences. I enjoy web development, problem solving, and learning by building.
+          </p>
+          <p class="muted">This is a tiny one-page site you can edit and make your own. Replace text, add links, and ship! 🚀</p>
+          <div class="chips" aria-label="Skills">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Git & GitHub</span>
+            <span class="chip">C++ / OOP</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Info & Links</h2>
+          <div class="list">
+            <div class="item">
+              <strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a>
+            </div>
+            <div class="item">
+              <strong>GitHub:</strong> <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a>
+            </div>
+            <div class="item">
+              <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a>
+            </div>
+            <div class="item">
+              <strong>Location:</strong> Kathmandu, Nepal
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section id="projects" style="margin-top:18px">
+        <h2>Projects</h2>
+        <div class="list">
+          <div class="item">
+            <strong>Project One</strong>
+            <div class="muted">A short line about what it does and what you learned.</div>
+          </div>
+          <div class="item">
+            <strong>Project Two</strong>
+            <div class="muted">Add a link to the repo or a live demo when ready.</div>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h2>Contact</h2>
+        <p>
+          Want to collaborate or just say hi? Email me at
+          <a href="mailto:you@example.com">you@example.com</a>.
+        </p>
+      </section>
+
+      <footer>
+        © <span id="y"></span> Monalisha Uprety • Made with a cup of chai and curiosity
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
